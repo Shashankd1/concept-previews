@@ -1,9 +1,17 @@
 {
   "ttl_days": 14,
   "previews": {
-    "dr-kayande-dental-clinic": {"published": "2026-12-20"},
-    "perfect-dental-clinic": {"published": "2026-12-20"},
-    "dr-kane-dental-clinic": {"published": "2026-12-20"},
-    "miss-dentist": {"published": "2026-12-20"}
+    "dr-kayande-dental-clinic": {
+      "published": "2026-12-20"
+    },
+    "perfect-dental-clinic": {
+      "published": "2026-12-20"
+    },
+    "dr-kane-dental-clinic": {
+      "published": "2026-12-20"
+    },
+    "miss-dentist": {
+      "published": "2026-12-20"
+    }
   }
 }
