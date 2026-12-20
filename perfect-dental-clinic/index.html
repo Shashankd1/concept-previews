@@ -51,12 +51,12 @@ h3{font-weight:500;font-size:20px;line-height:28px}
 header.top{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:saturate(1.4) blur(12px);border-bottom:1px solid var(--line)}
 .nav{display:flex;align-items:center;justify-content:space-between;height:68px;gap:24px}
 .mark{font-weight:600;font-size:18px;line-height:1;text-decoration:none;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
-.links{display:flex;gap:32px;font-size:15px}
+.links{display:flex;gap:28px;font-size:15px;white-space:nowrap}
 .links a{position:relative;text-decoration:none;color:var(--ink2);transition:color .2s;padding:4px 0}
 .links a::after{content:"";position:absolute;left:0;right:0;bottom:0;height:1.5px;background:var(--accent);transform:scaleX(0);transform-origin:left;transition:transform .3s var(--ease)}
 .links a:hover{color:var(--ink)}.links a:hover::after{transform:scaleX(1)}
 .nav .btn{height:40px;padding:0 20px;font-size:15px;flex:none}
-@media(max-width:820px){.links{display:none}}
+@media(max-width:1060px){.links{display:none}}
 
 /* reveal system: one direction, one curve */
 .js .rv{opacity:0;transform:translateY(20px);transition:opacity .8s var(--ease),transform .8s var(--ease);transition-delay:var(--d,0s)}
