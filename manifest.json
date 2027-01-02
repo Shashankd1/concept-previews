@@ -1,98 +1,119 @@
 {
-  "ttl_days": 14,
-  "previews": {
-    "dr-kayande-dental-clinic": {
-      "published": "2026-12-20"
-    },
-    "perfect-dental-clinic": {
-      "published": "2026-12-20"
-    },
-    "dr-kane-dental-clinic": {
-      "published": "2026-12-20"
-    },
-    "miss-dentist": {
-      "published": "2026-12-20"
-    },
-    "dr-sanaps-clinic": {
-      "published": "2026-12-20"
-    },
-    "tooth-and-co-dental-clinic": {
-      "published": "2026-12-20"
-    },
-    "dr-sharayus-dental-clinic": {
-      "published": "2026-12-20"
-    },
-    "dr-mundhes-dental-care": {
-      "published": "2026-12-20"
-    },
-    "prime-smile-dental-clinic": {
-      "published": "2026-12-20"
-    },
-    "harmony-multi-speciality-dental-care": {
-      "published": "2026-12-20"
-    },
-    "atharva-multispeciality-dental-clinic": {
-      "published": "2026-12-23"
-    },
-    "i-smile-dental-care": {
-      "published": "2026-12-23"
-    },
-    "dr-saylis-house-of-32-dental-clinic": {
-      "published": "2026-12-23"
-    },
-    "iconic-32-dental-care": {
-      "published": "2026-12-23"
-    },
-    "beaudent-dental-clinic": {
-      "published": "2026-12-23"
-    },
-    "global-dental-care": {
-      "published": "2026-12-24"
-    },
-    "innodent-dental-clinic-and-implant-centre": {
-      "published": "2026-12-24"
-    },
-    "bridgeway-dental-clinic": {
-      "published": "2026-12-24"
-    },
-    "sm-dental-care": {
-      "published": "2026-12-24"
-    },
-    "life-dental-care": {
-      "published": "2026-12-24"
-    },
-    "dr-anjalis-dental-care": {
-      "published": "2026-12-27"
-    },
-    "clippy-smile": {
-      "published": "2026-12-27"
-    },
-    "dental-care-and-endodontic-centre": {
-      "published": "2026-12-29"
-    },
-    "dr-nilam-chavan": {
-      "published": "2026-12-29"
-    },
-    "dr-phadatare-dental-clinic": {
-      "published": "2026-12-29"
-    },
-    "dr-smita-jadhav": {
-      "published": "2026-12-29"
-    },
-    "hashtag": {
-      "published": "2026-12-29"
-    },
-    "i-dent-dental-clinic": {
-      "published": "2026-12-29"
-    },
-    "omkar-dental-clinic": {
-      "published": "2026-12-29"
-    },
-    "smile-arc-dental-care": {
-      "published": "2026-12-29"
-    },
-    "wellness-dental-clinic-wakad": {
-      "published": "2026-12-29"
-    }
+ "ttl_days": 14,
+ "previews": {
+  "dr-kayande-dental-clinic": {
+   "published": "2026-12-20"
+  },
+  "perfect-dental-clinic": {
+   "published": "2026-12-20"
+  },
+  "dr-kane-dental-clinic": {
+   "published": "2026-12-20"
+  },
+  "miss-dentist": {
+   "published": "2026-12-20"
+  },
+  "dr-sanaps-clinic": {
+   "published": "2026-12-20"
+  },
+  "tooth-and-co-dental-clinic": {
+   "published": "2026-12-20"
+  },
+  "dr-sharayus-dental-clinic": {
+   "published": "2026-12-20"
+  },
+  "dr-mundhes-dental-care": {
+   "published": "2026-12-20"
+  },
+  "prime-smile-dental-clinic": {
+   "published": "2026-12-20"
+  },
+  "harmony-multi-speciality-dental-care": {
+   "published": "2026-12-20"
+  },
+  "atharva-multispeciality-dental-clinic": {
+   "published": "2026-12-23"
+  },
+  "i-smile-dental-care": {
+   "published": "2026-12-23"
+  },
+  "dr-saylis-house-of-32-dental-clinic": {
+   "published": "2026-12-23"
+  },
+  "iconic-32-dental-care": {
+   "published": "2026-12-23"
+  },
+  "beaudent-dental-clinic": {
+   "published": "2026-12-23"
+  },
+  "global-dental-care": {
+   "published": "2026-12-24"
+  },
+  "innodent-dental-clinic-and-implant-centre": {
+   "published": "2026-12-24"
+  },
+  "bridgeway-dental-clinic": {
+   "published": "2026-12-24"
+  },
+  "sm-dental-care": {
+   "published": "2026-12-24"
+  },
+  "life-dental-care": {
+   "published": "2026-12-24"
+  },
+  "dr-anjalis-dental-care": {
+   "published": "2026-12-27"
+  },
+  "clippy-smile": {
+   "published": "2026-12-27"
+  },
+  "dental-care-and-endodontic-centre": {
+   "published": "2026-12-29"
+  },
+  "dr-nilam-chavan": {
+   "published": "2026-12-29"
+  },
+  "dr-phadatare-dental-clinic": {
+   "published": "2026-12-29"
+  },
+  "dr-smita-jadhav": {
+   "published": "2026-12-29"
+  },
+  "hashtag": {
+   "published": "2026-12-29"
+  },
+  "i-dent-dental-clinic": {
+   "published": "2026-12-29"
+  },
+  "omkar-dental-clinic": {
+   "published": "2026-12-29"
+  },
+  "smile-arc-dental-care": {
+   "published": "2026-12-29"
+  },
+  "wellness-dental-clinic-wakad": {
+   "published": "2026-12-29"
+  },
+  "dr-deos-super-tooth": {
+   "published": "2027-01-02"
+  },
+  "all-about-smiles": {
+   "published": "2027-01-02"
+  },
+  "dr-nitin-sapats-shri-sai": {
+   "published": "2027-01-02"
+  },
+  "kshirsagar-dental-clinic": {
+   "published": "2027-01-02"
+  },
+  "smile-stories": {
+   "published": "2027-01-02"
+  },
+  "enamel-dental-care": {
+   "published": "2027-01-02"
+  },
+  "dr-pawans-dental-care": {
+   "published": "2027-01-02"
   }
+ }
 }
